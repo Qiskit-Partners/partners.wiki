@@ -11,3 +11,7 @@ The benefits of becoming a Qiskit Partner include:
 - Inclusion of Partner documentation with Qiskit documentation and visibility on the [qiskit.org](https://qiskit.org) website.
 - Joint announcements such as blog posts, tutorials, and community events.
 - Collaboration and engagement in the open development of Qiskit.
+
+## Requirements
+
+See the [Qiskit Partners requirements](https://github.com/Qiskit-Partners/partners/wiki/Qiskit-Partners-requirements).
